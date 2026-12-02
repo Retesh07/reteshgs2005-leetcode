@@ -14,8 +14,8 @@ Solutions and progress for [**reteshgs2005**](https://leetcode.com/u/reteshgs200
 
 | Difficulty | Solutions |
 |------------|----------:|
-| 🟢 Easy | 152 |
-| 🟡 Medium | 242 |
+| 🟢 Easy | 151 |
+| 🟡 Medium | 243 |
 | 🔴 Hard | 51 |
 
 ## 🧠 Topics
@@ -668,7 +668,7 @@ Solutions and progress for [**reteshgs2005**](https://leetcode.com/u/reteshgs200
 
 | Problem | Difficulty |
 |---------|------------|
-| [0067 Add Binary](./0067-add-binary/) | Easy |
+| [0067 Add Binary](./0067-add-binary/) | Medium |
 | [0078 Subsets](./0078-subsets/) | Medium |
 | [0090 Subsets II](./0090-subsets-ii/) | Medium |
 | [0136 Single Number](./0136-single-number/) | Easy |
@@ -1505,7 +1505,7 @@ Solutions and progress for [**reteshgs2005**](https://leetcode.com/u/reteshgs200
 | [0050 Pow(x, n)](./0050-powx-n/) | Medium |
 | [0062 Unique Paths](./0062-unique-paths/) | Medium |
 | [0066 Plus One](./0066-plus-one/) | Easy |
-| [0067 Add Binary](./0067-add-binary/) | Easy |
+| [0067 Add Binary](./0067-add-binary/) | Medium |
 | [0069 Sqrt(x)](./0069-sqrtx/) | Easy |
 | [0070 Climbing Stairs](./0070-climbing-stairs/) | Easy |
 | [0150 Evaluate Reverse Polish Notation](./0150-evaluate-reverse-polish-notation/) | Medium |
@@ -1852,7 +1852,7 @@ Solutions and progress for [**reteshgs2005**](https://leetcode.com/u/reteshgs200
 |---------|------------|
 | [0043 Multiply Strings](./0043-multiply-strings/) | Medium |
 | [0054 Spiral Matrix](./0054-spiral-matrix/) | Medium |
-| [0067 Add Binary](./0067-add-binary/) | Easy |
+| [0067 Add Binary](./0067-add-binary/) | Medium |
 | [0566 Reshape the Matrix](./0566-reshape-the-matrix/) | Easy |
 | [0682 Baseball Game](./0682-baseball-game/) | Easy |
 | [0735 Asteroid Collision](./0735-asteroid-collision/) | Medium |
@@ -2011,7 +2011,7 @@ Solutions and progress for [**reteshgs2005**](https://leetcode.com/u/reteshgs200
 | [0043 Multiply Strings](./0043-multiply-strings/) | Medium |
 | [0044 Wildcard Matching](./0044-wildcard-matching/) | Hard |
 | [0049 Group Anagrams](./0049-group-anagrams/) | Medium |
-| [0067 Add Binary](./0067-add-binary/) | Easy |
+| [0067 Add Binary](./0067-add-binary/) | Medium |
 | [0071 Simplify Path](./0071-simplify-path/) | Medium |
 | [0072 Edit Distance](./0072-edit-distance/) | Medium |
 | [0076 Minimum Window Substring](./0076-minimum-window-substring/) | Hard |
